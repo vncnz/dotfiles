@@ -188,7 +188,7 @@ _music_complete() {
 }
 
 tm() {
-    echo "timer $1" > /tmp/heimdallr_cmds
+    echo "timer $1" > /tmp/ratatoskr_cmds
 }
 
 # Convert all FLACs in current directory to 320k MP3, preserving metadata/artwork and skipping existing MP3s
