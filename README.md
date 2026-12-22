@@ -33,7 +33,7 @@ stow -t ~ .
 |pacman | pika-backup              | backup system
 |pacman | wl-clipboard             | for wl-copy in pipeline with cmds
 |pacman | iwd impala               | for wireless management through a TUI
-|pacman | nmtui                    | for wireless management through a TUI
+|------ | nmtui                    | for wireless management through a TUI
 |pacman | bluetui                  | for bluetooth management through a TUI
 |AUR    | tray-tui                 | for tray usage through a TUI
 |pacman | diskonaut                | for disk usage through a TUI
@@ -53,7 +53,7 @@ stow -t ~ .
 |pacman | bandwhich                | Network monitor
 |pacman | bat                      | Quick text file viewer in terminal with syntx highlighting
 |pacman | dictd                    | Dictionary lookup in the terminal
-|pacman | exiftool                 | Read and write meta information in file
+|       | exiftool                 | Read and write meta information in file
 |AUR    | unipicker                | Find an unicode character (emojis included) through fzf or custom dmenu-like program
 |pacman | progress                 | Displays the percentage of copied data of running basic commands like cp, mv, dd, zip and so on
 |AUR    | kmp3-git                 | Just a light mp3 player for my local music library
