@@ -20,8 +20,8 @@ stow -t ~ .
 |pacman | zip                      | for archive management in command line
 |pacman | brightnessctl            | brightness management
 |       | (eww)                    | used by the infobar on the bottom of the screen
-|pacman | fuzzel                   | launcher
-|       | iwmenu                   | network management
+|pacman | fuzzel                   | launcher (used as backup)
+|       | (iwmenu)                 | network management
 |pacman | jq                       | json parser for bash
 |pacman | ttf-nerd-fonts-symbols*  | icons
 |AUR    | googledot-cursor-theme   | a cursor theme
@@ -39,7 +39,7 @@ stow -t ~ .
 |pacman | diskonaut                | for disk usage through a TUI
 |pacman | gdu                      | for disk usage
 |pacman | lf                       | for file exploring through a TUI
-|pacman | texlive-luatex           | latex
+|pacman | (texlive-luatex)         | latex
 |pacman | power-profiles-daemon    | Power management
 |AUR    | (matugen)                | generate colors for wallpaper
 |pacman | (python-ignis)           | Alternative for quickshell/eww, swaync, swaybg
