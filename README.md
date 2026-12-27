@@ -32,7 +32,7 @@ stow -t ~ .
 |pacman | swaylock                 | lock screen
 |pacman | pika-backup              | backup system
 |pacman | wl-clipboard             | for wl-copy in pipeline with cmds
-|pacman | iwd impala               | for wireless management through a TUI
+|pacman | (iwd) (impala)           | for wireless management through a TUI
 |------ | nmtui                    | for wireless management through a TUI
 |pacman | bluetui                  | for bluetooth management through a TUI
 |AUR    | tray-tui                 | for tray usage through a TUI
