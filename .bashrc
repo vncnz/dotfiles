@@ -6,7 +6,7 @@
 [[ $- != *i* ]] && return
 
 export HISTCONTROL=ignoreboth:erasedups
-export HISTIGNORE="ls *:pwd:history:clear:shutdown:reboot:date:man *:mp:tm *:numr-cli *"
+export HISTIGNORE="ls *:pwd:history:clear:shutdown:reboot:date:man *:mp:tm *:numr-cli *:clear_pacman_interrupted:cal:sko"
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
@@ -36,6 +36,8 @@ alias gitdraw="git log --graph --abbrev-commit --decorate --format=format:'%C(ye
 
 # Make rm always interactive. If you want to remove a lot of files without confirm, you can pipeline yes and rm (yes | rm ...)
 alias rm='rm -i'
+
+alias clear_pacman_interrupted='sudo find /var/cache/pacman/pkg/ -type d -name "download-*" -exec rm -rf {} +'
 
 if ! command -v xo >/dev/null; then
   command -v xo > /dev/null || xo () {
@@ -189,6 +191,9 @@ _music_complete() {
 
 tm() {
     echo "timer $1" > /tmp/ratatoskr_cmds
+}
+sko() {
+    echo "$1" > /tmp/skoll_cmds
 }
 
 # Convert all FLACs in current directory to 320k MP3, preserving metadata/artwork and skipping existing MP3s
